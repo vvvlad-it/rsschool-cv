@@ -28,3 +28,7 @@ function greet(name) {
   return "Hello, " + name;
 }
 ```
+
+## Experience
+
+I have no commercial IT experience yet. I am learning front-end development.
