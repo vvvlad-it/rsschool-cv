@@ -12,3 +12,11 @@ I am a medical doctor and I also have a degree in economics.
 I create content for YouTube and edit videos.
 I became interested in IT and decided to study it on my own.
 Now I'm learning front-end development.
+
+## Skills
+
+- Git, GitHub
+- VS Code
+- Video editing: CapCut, DaVinci Resolve
+- Working with AI tools
+- Video and content creation
