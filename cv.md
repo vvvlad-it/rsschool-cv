@@ -32,3 +32,9 @@ function greet(name) {
 ## Experience
 
 I have no commercial IT experience yet. I am learning front-end development.
+
+## Education
+
+- Medical degree
+- Degree in Economics
+- RS School: front-end course (in progress)
