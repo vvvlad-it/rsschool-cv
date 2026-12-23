@@ -20,3 +20,11 @@ Now I'm learning front-end development.
 - Video editing: CapCut, DaVinci Resolve
 - Working with AI tools
 - Video and content creation
+
+## Code Example
+
+```js
+function greet(name) {
+  return "Hello, " + name;
+}
+```
