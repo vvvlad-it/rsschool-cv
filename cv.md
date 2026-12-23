@@ -38,3 +38,7 @@ I have no commercial IT experience yet. I am learning front-end development.
 - Medical degree
 - Degree in Economics
 - RS School: front-end course (in progress)
+
+## English
+
+A2 (Pre-Intermediate). I am improving my English.
